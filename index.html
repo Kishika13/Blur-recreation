@@ -642,175 +642,85 @@
             --bs-gutter-y: 40px
         }
 
-        .footer-section {
-            position: relative;
-            width: 100%;
-            height: 750px;
-            margin: 0;
-            padding: 0;
-            overflow: hidden
-        }
+       .footer-section {
+    position: relative;
+    width: 100%;
+    min-height: 650px;
 
-        .footer-details {
-            position: absolute;
-            top: 50%;
-            right: 8%;
-            left: auto;
-            transform: translateY(-50%);
-            width: 42%;
-            max-width: 700px;
-            z-index: 2
-        }
+    background-image: url("assets/footer image.png");
+    background-size: cover;
+    background-position: left center;
+    background-repeat: no-repeat;
 
-        .footer-image {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 70%;
-            display: block;
-            object-fit: cover;
-            object-position: left center;
-            z-index: 0
-        }
+    overflow: hidden;
+}
 
-        .footer-details {
-            position: absolute;
-            top: 50%;
-            left: 8%;
-            transform: translateY(-50%);
-            width: 90%;
-            max-width: 700px;
-            z-index: 1
-        }
 
-        .footer-details h2 {
-            margin: 0 0 35px;
-            font-family: Poppins, sans-serif;
-            font-size: clamp(35px, 4vw, 65px);
-            font-weight: 500;
-            line-height: 1.15;
-            color: #063b5d
-        }
+.footer-details {
+    position: absolute;
+    top: 50%;
+    right: 8%;
 
-        .subscribe-form {
-            width: 100%;
-            max-width: 600px;
-            height: 62px;
-            display: flex;
-            align-items: center;
-            border: 2px solid #fff;
-            border-radius: 50px
-        }
+    width: 42%;
+    max-width: 700px;
 
-        .subscribe-form input {
-            flex: 1;
-            height: 100%;
-            padding: 0 25px;
-            border: none;
-            outline: 0;
-            background: 0 0;
-            color: #063b5d;
-            font-family: Poppins, sans-serif;
-            font-size: 16px
-        }
+    transform: translateY(-50%);
+    z-index: 2;
+}
 
-        .subscribe-form input::placeholder {
-            color: #fff
-        }
+.footer-details h2 {
+    margin: 0 0 35px;
 
-        .subscribe-form button {
-            height: 54px;
-            margin-right: 3px;
-            padding: 0 32px;
-            border: none;
-            border-radius: 50px;
-            background: #9a1f50;
-            color: #fff;
-            font-family: Poppins, sans-serif;
-            font-size: 25px;
-            cursor: pointer;
-            transition: .3s ease
-        }
+    color: #c1958a;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(32px, 3.2vw, 58px);
+    font-weight: 500;
+    line-height: 1.15;
+}
 
-        .subscribe-form button:hover {
-            background: #9b786f;
-            transform: translateY(-2px)
-        }
+.subscribe-form {
+    width: 100%;
+    height: 62px;
 
-        .footer-section {
-            position: relative;
-            width: 100%;
-            height: 750px;
-            margin: 0;
-            padding: 0;
-            overflow: hidden
-        }
+    display: flex;
+    align-items: center;
 
-        .footer-image {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            display: block;
-            object-fit: cover;
-            object-position: left center;
-            z-index: 0
-        }
+    border: 2px solid #ffffff;
+    border-radius: 50px;
+}
 
-        .footer-details {
-            position: absolute;
-            top: 50%;
-            right: 8%;
-            left: auto;
-            transform: translateY(-50%);
-            width: 42%;
-            max-width: 700px;
-            z-index: 2
-        }
+.subscribe-form input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
 
-        .footer-details h2 {
-            margin: 0 0 35px;
-            font-family: Poppins, sans-serif;
-            font-size: clamp(32px, 3.2vw, 58px);
-            font-weight: 500;
-            line-height: 1.15;
-            color: #c1958a
-        }
+    padding: 0 25px;
 
-        .subscribe-form {
-            width: 100%;
-            height: 62px;
-            display: flex;
-            align-items: center;
-            border: 2px solid #fff;
-            border-radius: 50px
-        }
+    border: none;
+    outline: none;
+    background: transparent;
 
-        .subscribe-form input {
-            flex: 1;
-            min-width: 0;
-            height: 100%;
-            padding: 0 25px;
-            border: none;
-            outline: 0;
-            background: 0 0;
-            color: #000
-        }
+    color: #000000;
+    font-size: 16px;
+}
 
-        .subscribe-form input::placeholder {
-            color: #fff
-        }
+.subscribe-form input::placeholder {
+    color: #ffffff;
+}
 
-        .subscribe-form button {
-            height: 54px;
-            margin-right: 3px;
-            padding: 0 32px;
-            border: none;
-            border-radius: 50px;
-            background: #9b786f;
-            color: #fff;
-            cursor: pointer
-        }
+.subscribe-form button {
+    height: 54px;
+    margin-right: 3px;
+    padding: 0 32px;
+
+    border: none;
+    border-radius: 50px;
+
+    background: #9b786f;
+    color: #ffffff;
+
+    cursor: pointer;
+}
 
         .personal-footer {
             width: 100%;
@@ -1954,30 +1864,12 @@
                             <p class="hero-text">
                                 Must have deals on our best-selling babies that you just can't miss!
                             </p>
-                            <a href="assets/https://blurindia.com/" target="_blank">
+                            <a href="https://blurindia.com/" target="_blank">
                                 <button class="btn btn-shop mt-4">
                                     ♡ Shop Now
                                 </button>
                             </a>
-                            <div class="blur-slider-section">
-                                <div class="slider-wrapper">
-                                    <div class="slider-track">
-                                        <span><i>BLUR</i></span>
-                                        <span><i>BLUR</i></span>
-                                        <span><i>BLUR</i></span>
-                                        <span><i>BLUR</i></span>
-                                        <span><i>BLUR</i></span>
-                                        <span><i>BLUR</i></span>
-                                        <span><i>BLUR</i></span>
-                                        <span><i>BLUR</i></span>
-                                        <span><i>BLUR</i></span>
-                                        <span><i>BLUR</i></span>
-                                        <span><i>BLUR</i></span>
-                                        <span><i>BLUR</i></span>
-
-                                    </div>
-                                </div>
-                            </div>
+                            
 
                         </div>
                     </div>
@@ -2045,7 +1937,7 @@
                             <p class="love-customer-name"><b>— XYZ</b></p>
 
 
-                            <a href="assets/https://blurindia.com/products/solid-perfume" target="_blank">
+                            <a href="https://blurindia.com/products/solid-perfume" target="_blank">
                                 <button class="bi bi-arrow-right-circle love-btn mt-4">
                                     Go Checkkk
                                 </button>
@@ -2077,7 +1969,7 @@
                             transform your passion for beauty into a rewarding opportunity!
                         </p>
 
-                        <a href="assets/https://blurindia.com/pages/join-team-blur" class="affiliate-btn" target="_blank">
+                        <a href="https://blurindia.com/pages/join-team-blur" class="affiliate-btn" target="_blank">
                             <i class="bi bi-arrow-right-circle"></i>
                             Learn More
                         </a>
@@ -2281,14 +2173,11 @@
     </section>
     <section class="footer-section">
 
-       
-        <img src="assets/footer image.png" alt="Newsletter background" class="footer-image">
-
         
         <div class="footer-details">
 
             <h2>
-                Secret codes, free gifts<br> and all that jazz for our people inour email list
+                Secret codes, free gifts<br> and all that jazz for our people in our email list
             </h2>
 
             <form class="subscribe-form">
@@ -2306,11 +2195,7 @@
         <div class="container">
 
             <div class="row gy-5">
-
-
-
-               
-                <div class="col-lg-3 col-md-4 col-6">
+                <div class="col-lg-3 ">
                     <div class="footer-column">
                         <h4>Explore</h4>
 
@@ -2322,7 +2207,7 @@
                 </div>
 
                 
-                <div class="col-lg-3 col-md-4">
+                <div class="col-lg-3 ">
                     <div class="footer-column footer-contact">
                         <h4>Contact</h4>
 
@@ -2423,4 +2308,4 @@
 
 
 
-</html>
+            </html>
